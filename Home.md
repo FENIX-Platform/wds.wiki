@@ -10,7 +10,7 @@ This module contains all the base libraries that implement the business logic of
 
 # WDS
 WDS is a web application that exposes all the REST services needed to extract and present data from different datasources and in different formats such as JSON, XML, HTML, Excel and so forth.
-## Add a Datasource
+## Datasources Management
 The datasources made available by WDS are configured through JSON files contained in the /src/main/webapp/datasources folder. Each file in this directory is structured as a JSON array of objects as per the example below:
 ```json
 [

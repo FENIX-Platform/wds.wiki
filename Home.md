@@ -37,32 +37,32 @@ Each object in the array must contain the following elements:
 <tr>
 <td>id</td>
 <td>Unique name for the datasource. This name will be used in the REST services to access the DB.</td>
-<td>_MYDATASOURCE_</td>
+<td>MYDATASOURCE</td>
 <tr>
 <tr>
 <td>driver</td>
 <td>Type of connector to be used.</td>
-<td>_PostgreSQL_ or _SQLServer2000_</td>
+<td>PostgreSQL or SQLServer2000</td>
 <tr>
 <tr>
 <td>url</td>
 <td>JDBC string for the datasource.</td>
-<td>_jdbc:postgresql://127.0.0.1:5432/my_datasource_</td>
+<td>jdbc:postgresql://127.0.0.1:5432/my_datasource</td>
 <tr>
 <tr>
 <td>dbName</td>
 <td>The name of the database as is in the DBMS.</td>
-<td>_my_db_</td>
+<td>my_db</td>
 <tr>
 <tr>
 <td>username</td>
 <td>Username to access the DBMS.</td>
-<td>_my_username_</td>
+<td>my_username</td>
 <tr>
 <tr>
 <td>password</td>
 <td>Password to access the DBMS.</td>
-<td>_my_password_</td>
+<td>my_password</td>
 <tr>
 </tbody>
 </table>

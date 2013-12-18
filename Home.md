@@ -25,8 +25,8 @@ The datasources made available by WDS are configured through JSON files containe
 ]
 ```
 Each object in the array must contain the following elements:
-dog | bird | cat
-----|------|----
-foo | foo  | foo
-bar | bar  | bar
-baz | baz  | baz
+<table>
+<tr>
+<td>pippo</td>
+</tr>
+</table>

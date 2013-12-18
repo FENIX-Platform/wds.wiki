@@ -28,12 +28,16 @@ Each object in the array must contain the following elements:
 <table>
 <thead>
 <tr>
-<th>pippo</th>
+<th>Name</th>
+<th>Description</th>
+<th>Example</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>pippo</td>
+<td>id</td>
+<td>Unique name for the datasource. This name will be used in the REST services to access the DB.</td>
+<td>MYDATASOURCE</td>
 <tr>
 </tbody>
 </table>

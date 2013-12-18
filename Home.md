@@ -26,7 +26,14 @@ The datasources made available by WDS are configured through JSON files containe
 ```
 Each object in the array must contain the following elements:
 <table>
+<thead>
+<tr>
+<th>pippo</th>
+</tr>
+</thead>
+<tbody>
 <tr>
 <td>pippo</td>
-</tr>
+<tr>
+</tbody>
 </table>

@@ -3,6 +3,7 @@ Welcome to the WDS wiki!
 WDS acronym stands for Web Data Server. The purpose of this project is to provide data through REST services from different datasources and in different formats. WDS project is composed by two different modules:
 * wds-core
 * wds
+
 The user is required to know the data model in order to be able to query the selected datasource.
 
 # WDS Core

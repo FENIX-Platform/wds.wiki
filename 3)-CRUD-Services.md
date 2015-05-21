@@ -33,3 +33,15 @@ The type of each parameter may change according to the required CRUD service and
 |query|string / {}|string / {}|string / {}|string / {}|
 |collection|string|string|string|string|
 |outputType|[] / {}|[] / {}|[] / {}|[] / {}|
+
+CREATE
+------
+
+### SQL
+
+```sql
+INSERT INTO Customers (CustomerName, City, Country)
+VALUES ('Cardinal', 'Stavanger', 'Norway');
+```
+
+### NoSQL

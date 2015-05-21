@@ -1,6 +1,3 @@
-Configuration
-=============
-
 The datasources made available by WDS are configured through the JSON file stored in:
 
 ```

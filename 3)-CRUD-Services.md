@@ -25,9 +25,11 @@ Each service takes four parameters:
 Parameter Types
 ===============
 
-The type of each parameter changes according to the required CRUD service.
+The type of each parameter may change according to the required CRUD service and database type.
 
 |   |CREATE|RETRIEVE|UPDATE|DELETE|
 |---|------|--------|------|------|
-|datasource|||||
-|datasource|||||
+|datasource|string|string|string|string|
+|query|string / {}|string / {}|string / {}|string / {}|
+|collection|string|string|string|string|
+|outputType|[] / {}|[] / {}|[] / {}|[] / {}|

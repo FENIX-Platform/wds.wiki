@@ -74,3 +74,23 @@ There is no need to pass the ```collection``` parameter considering that it is a
 The system will generate and execute the SQL statement.
 
 ### NoSQL
+
+#### MongoDB
+
+MongoDB requires a JSON object and the collection name to insert a new document in the collection.
+
+```javascript
+{
+   "datasource": "MYDB",
+   "query": {
+      "CustomerName": "Cardinal",
+      "City": "Stavanger",
+      "Country": "Norway"
+   },
+   "collection": "Customers"
+}
+```
+
+#### Orient
+
+TBD

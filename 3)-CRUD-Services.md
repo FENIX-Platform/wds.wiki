@@ -39,9 +39,36 @@ CREATE
 
 ### SQL
 
+As instance it is possible to implement the following ```INSERT``` statement by passing either a ```string``` or a JSON object:
+
 ```sql
 INSERT INTO Customers (CustomerName, City, Country)
 VALUES ('Cardinal', 'Stavanger', 'Norway');
 ```
 
+#### String
+
+```javascript
+{
+   "datasource": "MYDB",
+   "query": "INSERT INTO Customers (CustomerName, City, Country) VALUES ('Cardinal', 'Stavanger', 'Norway')"
+}
+```
+
+There is no need to pass the ```collection``` parameter considering that it is already specified in the SQL query.
+
 ### NoSQL
+
+```javascript
+{
+   "datasource": "MYDB",
+   "query": {
+      "CustomerName": "Cardinal",
+      "City": "Stavanger",
+      "Country": "Norway"
+   },
+   "collection": "Customers"
+}
+```
+
+The system will generate and execute the SQL statement.

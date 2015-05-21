@@ -1,5 +1,5 @@
 HTTP Methods
-------------
+============
 
 [CRUD services](http://en.wikipedia.org/wiki/Create,_read,_update_and_delete) have been implemented following the [REST paradigm](http://en.wikipedia.org/wiki/Representational_state_transfer):
 
@@ -11,7 +11,7 @@ HTTP Methods
 |Delete|DELETE|
 
 Parameters
-----------
+==========
 
 Each service takes four parameters:
 
@@ -21,3 +21,13 @@ Each service takes four parameters:
 |query|Payload that will be passed to the DB.|n.a.|
 |collection|Name of the collection (NoSQL) or of the table (SQL).|n.a.|
 |outputType|Defines the format of the output: array of arrays or array of objects.|object (default)<br>array|
+
+Parameter Types
+===============
+
+The type of each parameter changes according to the required CRUD service.
+
+|   |CREATE|RETRIEVE|UPDATE|DELETE|
+|---|------|--------|------|------|
+|datasource|||||
+|datasource|||||

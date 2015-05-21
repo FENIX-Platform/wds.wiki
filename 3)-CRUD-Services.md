@@ -57,7 +57,7 @@ VALUES ('Cardinal', 'Stavanger', 'Norway');
 
 There is no need to pass the ```collection``` parameter considering that it is already specified in the SQL query.
 
-### NoSQL
+#### JSON
 
 ```javascript
 {
@@ -72,3 +72,5 @@ There is no need to pass the ```collection``` parameter considering that it is a
 ```
 
 The system will generate and execute the SQL statement.
+
+### NoSQL

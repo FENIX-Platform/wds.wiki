@@ -28,8 +28,8 @@ Each object in this file describes a datasource as per the example below:
 
 Each object has the following properties:
 
-|Name|Description|Example|Default|
-|----|-----------|-------|-------|
+|Name|Description|Example|
+|----|-----------|-------|
 |id|Unique name for the datasource. This name will be used in the REST services to access the DB.|MYDATASOURCE|n.a.|
 |driver|Type of connector to be used.|<ul><li>PostgreSQL</li><li>SQLServer2000</li><li>MongoDB</li><li>OrientDB</li><ul>|
 |url|JDBC string for the datasource.|jdbc:postgresql://127.0.0.1:5432/my_datasource|

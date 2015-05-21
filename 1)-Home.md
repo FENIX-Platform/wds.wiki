@@ -1,1 +1,0 @@
-WDS acronym stands for Web Data Server. This project is used to fetch data from different source types with standardized inputs and outputs.

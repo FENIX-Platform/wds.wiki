@@ -31,6 +31,6 @@ The payload is an object containing different fields according to the method and
 |-----------|------|--------|------|------|
 |**query**  |YES   |YES     |YES   |YES   |
 |**filters**|NO    |<li>SQL: NO</li><li>MongoDB: YES</li><li>OrientDB: NO</li>|||
-|**sort**   |NO    |<ul><li>SQL: NO</li><li>MongoDB: YES</li><li>OrientDB: NO</li></ul>|NO|NO|
-|**limit**  |NO    |<ul><li>SQL: NO</li><li>MongoDB: YES</li><li>OrientDB: NO</li></ul>|NO|NO|
+|**sort**   |NO    |<li>SQL: NO</li><li>MongoDB: YES</li><li>OrientDB: NO</li>|NO|NO|
+|**limit**  |NO    |<li>SQL: NO</li><li>MongoDB: YES</li><li>OrientDB: NO</li>|NO|NO|
 |**update** |NO    |NO|<ul><li>SQL: YES</li><li>MongoDB: YES</li><li>OrientDB: YES</li></ul>|NO|

@@ -22,14 +22,15 @@ Each service takes four parameters:
 |collection|Name of the collection (NoSQL) or of the table (SQL).|n.a.|
 |outputType|Defines the format of the output: array of arrays or array of objects.|object (default)<br>array|
 
-Parameter Types
-===============
+Payload
+=======
 
-The type of each parameter may change according to the required CRUD service and database type.
+The payload is an object containing different fields according to the method and to the DBMS type.
 
-|   |CREATE|RETRIEVE|UPDATE|DELETE|
-|---|------|--------|------|------|
-|**datasource**|string|string|string|string|
-|**query**|string / {}|string / {}|string / {}|string / {}|
-|**collection**|string|string|string|string|
-|**outputType**|[] / {}|[] / {}|[] / {}|[] / {}|
+|           |CREATE|RETRIEVE|UPDATE|DELETE|
+|-----------|------|--------|------|------|
+|**query**  |YES   |YES     |YES   |YES   |
+|**filters**|NO    |<ul><li>SQL: NO</li><li>MongoDB: YES</li><li>OrientDB: NO</li></ul>        |||
+|**sort**   |NO ||||
+|**limit**  |NO ||||
+|**update** |NO ||||

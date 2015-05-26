@@ -14,9 +14,8 @@ Each object in this file describes a datasource as per the example below:
       "url"       :   "jdbc:postgresql://127.0.0.1:5432/my_datasource",
       "dbName"    :   "my_db",
       "username"  :   "my_username",
-"create"    :   false,      
-"password"  :   "my_password"
-      
+      "password"  :   "my_password",
+      "create"    :   false,            
       "retrieve"  :   true,
       "update"    :   false,
       "delete"    :   false

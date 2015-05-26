@@ -28,7 +28,7 @@ Payload
 The payload is an object containing different fields according to the method and to the DBMS type.
 
 |           |CREATE|RETRIEVE|UPDATE|DELETE|
-|-----------|------|--------|------|------|
+|-----------|------|:------:|------|------|
 |**query**  |YES   |YES     |YES   |YES   |
 |**filters**|NO    |<li>SQL: NO</li><li>MongoDB: YES</li><li>OrientDB: NO</li>|NO|NO|
 |**sort**   |NO    |<li>SQL: NO</li><li>MongoDB: YES</li><li>OrientDB: NO</li>|NO|NO|

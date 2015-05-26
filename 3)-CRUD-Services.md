@@ -30,7 +30,7 @@ The payload is an object containing different fields according to the method and
 |           |CREATE|RETRIEVE|UPDATE|DELETE|
 |-----------|------|--------|------|------|
 |**query**  |YES   |YES     |YES   |YES   |
-|**filters**|NO    |<ul><li>SQL: NO</li><li>MongoDB: YES</li><li>OrientDB: NO</li></ul>|||
+|**filters**|NO    |<li>SQL: NO</li><li>MongoDB: YES</li><li>OrientDB: NO</li>|||
 |**sort**   |NO    |<ul><li>SQL: NO</li><li>MongoDB: YES</li><li>OrientDB: NO</li></ul>|NO|NO|
 |**limit**  |NO    |<ul><li>SQL: NO</li><li>MongoDB: YES</li><li>OrientDB: NO</li></ul>|NO|NO|
 |**update** |NO    |NO|<ul><li>SQL: YES</li><li>MongoDB: YES</li><li>OrientDB: YES</li></ul>|NO|
